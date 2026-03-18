@@ -1,0 +1,5 @@
+name,email,amount
+Alice Johnson,alice@example.com,1500.00
+Bob Smith,bob@example.com,2300.50
+Charlie,,0.00
+Diana Prince,diana@example.com,980.00
